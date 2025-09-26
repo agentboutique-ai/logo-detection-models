@@ -1,0 +1,4 @@
+train: ../../celebrity-face-detection-experiment/data/train/logos/images/train
+val: ../../celebrity-face-detection-experiment/data/train/logos/images/val
+nc: 1  # Number of classes
+names: ['Audi']  # Replace with your actual class name(s)
